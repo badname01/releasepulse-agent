@@ -1,0 +1,62 @@
+{
+  "@sentry/node": {
+    "package": "@sentry/node",
+    "latest_version": "8.45.0",
+    "advisories": [
+      {
+        "id": "GHSA-8f92-sentry-ctx",
+        "cve": "CVE-2026-21409",
+        "severity": "HIGH",
+        "affected_range": "< 8.40.0",
+        "patched_version": "8.40.0",
+        "summary": "AsyncLocalStorage context leak under high-concurrency HTTP retries can mix trace headers across requests.",
+        "recommendation": "Upgrade to >= 8.40.0 (recommended 8.45.0) before deploying multi-tenant webhook workers."
+      }
+    ]
+  },
+  "@acme/auth-sdk": {
+    "package": "@acme/auth-sdk",
+    "latest_version": "3.4.1",
+    "advisories": [
+      {
+        "id": "ACME-SEC-2026-04",
+        "cve": "CVE-2026-30112",
+        "severity": "MEDIUM",
+        "affected_range": "< 3.3.0",
+        "patched_version": "3.3.0",
+        "summary": "JWKS key cache does not honor Cache-Control max-age on rotated signing keys.",
+        "recommendation": "Upgrade to 3.4.1 during next maintenance window."
+      }
+    ]
+  },
+  "axios": {
+    "package": "axios",
+    "latest_version": "1.7.9",
+    "advisories": [
+      {
+        "id": "GHSA-jr5f-v2jv-69x6",
+        "cve": "CVE-2026-18904",
+        "severity": "HIGH",
+        "affected_range": "< 1.7.4",
+        "patched_version": "1.7.4",
+        "summary": "SSRF bypass via protocol-relative redirect URLs when baseURL is configured.",
+        "recommendation": "Upgrade immediately to 1.7.9 and verify redirect allowlists."
+      }
+    ]
+  },
+  "express": {
+    "package": "express",
+    "latest_version": "4.21.2",
+    "advisories": []
+  },
+  "lodash": {
+    "package": "lodash",
+    "latest_version": "4.17.21",
+    "advisories": []
+  },
+  "pg": {
+    "package": "pg",
+    "latest_version": "8.13.1",
+    "advisories": []
+  }
+}
