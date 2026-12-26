@@ -1,0 +1,199 @@
+{
+  "@sentry/node": {
+    "package": "@sentry/node",
+    "releases": [
+      {
+        "version": "8.32.0",
+        "released_at": "2026-06-12",
+        "breaking_changes": [
+          "Removed deprecated `Sentry.Handlers.requestHandler()` middleware; use `Sentry.setupExpressErrorHandler(app)` instead."
+        ],
+        "security_fixes": [],
+        "raw_notes": "Major Express v4/v5 instrumentation cleanup and removal of legacy v7 compatibility shims."
+      },
+      {
+        "version": "8.40.0",
+        "released_at": "2026-09-28",
+        "breaking_changes": [
+          "Default `tracesSampleRate` validation now rejects string values; pass a float between 0.0 and 1.0."
+        ],
+        "security_fixes": [
+          "CVE-2026-21409: Isolated AsyncLocalStorage scope cloning during undici HTTP retries."
+        ],
+        "raw_notes": "Security release fixing AsyncLocalStorage context leak and adding Gen AI span helpers."
+      },
+      {
+        "version": "8.45.0",
+        "released_at": "2026-12-10",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Added native `gen_ai.conversation.id` propagation and reduced span serialization overhead by 22%."
+      },
+      {
+        "version": "8.0.0",
+        "released_at": "2025-01-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.0.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c0a0f9e0b(chore: refactor worker pool #4100), c0a1f9e1b(chore: refactor worker pool #4101), c0a2f9e2b(chore: refactor worker pool #4102), c0a3f9e3b(chore: refactor worker pool #4103), c0a4f9e4b(chore: refactor worker pool #4104), c0a5f9e5b(chore: refactor worker pool #4105), c0a6f9e6b(chore: refactor worker pool #4106), c0a7f9e7b(chore: refactor worker pool #4107), c0a8f9e8b(chore: refactor worker pool #4108), c0a9f9e9b(chore: refactor worker pool #4109), c0a10f9e10b(chore: refactor worker pool #4110), c0a11f9e11b(chore: refactor worker pool #4111). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.1.0",
+        "released_at": "2025-02-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.1.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c1a0f9e0b(chore: refactor worker pool #4120), c1a1f9e1b(chore: refactor worker pool #4121), c1a2f9e2b(chore: refactor worker pool #4122), c1a3f9e3b(chore: refactor worker pool #4123), c1a4f9e4b(chore: refactor worker pool #4124), c1a5f9e5b(chore: refactor worker pool #4125), c1a6f9e6b(chore: refactor worker pool #4126), c1a7f9e7b(chore: refactor worker pool #4127), c1a8f9e8b(chore: refactor worker pool #4128), c1a9f9e9b(chore: refactor worker pool #4129), c1a10f9e10b(chore: refactor worker pool #4130), c1a11f9e11b(chore: refactor worker pool #4131). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.2.0",
+        "released_at": "2025-03-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.2.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c2a0f9e0b(chore: refactor worker pool #4140), c2a1f9e1b(chore: refactor worker pool #4141), c2a2f9e2b(chore: refactor worker pool #4142), c2a3f9e3b(chore: refactor worker pool #4143), c2a4f9e4b(chore: refactor worker pool #4144), c2a5f9e5b(chore: refactor worker pool #4145), c2a6f9e6b(chore: refactor worker pool #4146), c2a7f9e7b(chore: refactor worker pool #4147), c2a8f9e8b(chore: refactor worker pool #4148), c2a9f9e9b(chore: refactor worker pool #4149), c2a10f9e10b(chore: refactor worker pool #4150), c2a11f9e11b(chore: refactor worker pool #4151). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.3.0",
+        "released_at": "2025-04-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.3.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c3a0f9e0b(chore: refactor worker pool #4160), c3a1f9e1b(chore: refactor worker pool #4161), c3a2f9e2b(chore: refactor worker pool #4162), c3a3f9e3b(chore: refactor worker pool #4163), c3a4f9e4b(chore: refactor worker pool #4164), c3a5f9e5b(chore: refactor worker pool #4165), c3a6f9e6b(chore: refactor worker pool #4166), c3a7f9e7b(chore: refactor worker pool #4167), c3a8f9e8b(chore: refactor worker pool #4168), c3a9f9e9b(chore: refactor worker pool #4169), c3a10f9e10b(chore: refactor worker pool #4170), c3a11f9e11b(chore: refactor worker pool #4171). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.4.0",
+        "released_at": "2025-05-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.4.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c4a0f9e0b(chore: refactor worker pool #4180), c4a1f9e1b(chore: refactor worker pool #4181), c4a2f9e2b(chore: refactor worker pool #4182), c4a3f9e3b(chore: refactor worker pool #4183), c4a4f9e4b(chore: refactor worker pool #4184), c4a5f9e5b(chore: refactor worker pool #4185), c4a6f9e6b(chore: refactor worker pool #4186), c4a7f9e7b(chore: refactor worker pool #4187), c4a8f9e8b(chore: refactor worker pool #4188), c4a9f9e9b(chore: refactor worker pool #4189), c4a10f9e10b(chore: refactor worker pool #4190), c4a11f9e11b(chore: refactor worker pool #4191). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.5.0",
+        "released_at": "2025-06-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.5.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c5a0f9e0b(chore: refactor worker pool #4200), c5a1f9e1b(chore: refactor worker pool #4201), c5a2f9e2b(chore: refactor worker pool #4202), c5a3f9e3b(chore: refactor worker pool #4203), c5a4f9e4b(chore: refactor worker pool #4204), c5a5f9e5b(chore: refactor worker pool #4205), c5a6f9e6b(chore: refactor worker pool #4206), c5a7f9e7b(chore: refactor worker pool #4207), c5a8f9e8b(chore: refactor worker pool #4208), c5a9f9e9b(chore: refactor worker pool #4209), c5a10f9e10b(chore: refactor worker pool #4210), c5a11f9e11b(chore: refactor worker pool #4211). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.6.0",
+        "released_at": "2025-07-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.6.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c6a0f9e0b(chore: refactor worker pool #4220), c6a1f9e1b(chore: refactor worker pool #4221), c6a2f9e2b(chore: refactor worker pool #4222), c6a3f9e3b(chore: refactor worker pool #4223), c6a4f9e4b(chore: refactor worker pool #4224), c6a5f9e5b(chore: refactor worker pool #4225), c6a6f9e6b(chore: refactor worker pool #4226), c6a7f9e7b(chore: refactor worker pool #4227), c6a8f9e8b(chore: refactor worker pool #4228), c6a9f9e9b(chore: refactor worker pool #4229), c6a10f9e10b(chore: refactor worker pool #4230), c6a11f9e11b(chore: refactor worker pool #4231). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.7.0",
+        "released_at": "2025-08-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.7.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c7a0f9e0b(chore: refactor worker pool #4240), c7a1f9e1b(chore: refactor worker pool #4241), c7a2f9e2b(chore: refactor worker pool #4242), c7a3f9e3b(chore: refactor worker pool #4243), c7a4f9e4b(chore: refactor worker pool #4244), c7a5f9e5b(chore: refactor worker pool #4245), c7a6f9e6b(chore: refactor worker pool #4246), c7a7f9e7b(chore: refactor worker pool #4247), c7a8f9e8b(chore: refactor worker pool #4248), c7a9f9e9b(chore: refactor worker pool #4249), c7a10f9e10b(chore: refactor worker pool #4250), c7a11f9e11b(chore: refactor worker pool #4251). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.8.0",
+        "released_at": "2025-09-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.8.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c8a0f9e0b(chore: refactor worker pool #4260), c8a1f9e1b(chore: refactor worker pool #4261), c8a2f9e2b(chore: refactor worker pool #4262), c8a3f9e3b(chore: refactor worker pool #4263), c8a4f9e4b(chore: refactor worker pool #4264), c8a5f9e5b(chore: refactor worker pool #4265), c8a6f9e6b(chore: refactor worker pool #4266), c8a7f9e7b(chore: refactor worker pool #4267), c8a8f9e8b(chore: refactor worker pool #4268), c8a9f9e9b(chore: refactor worker pool #4269), c8a10f9e10b(chore: refactor worker pool #4270), c8a11f9e11b(chore: refactor worker pool #4271). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.9.0",
+        "released_at": "2025-10-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.9.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c9a0f9e0b(chore: refactor worker pool #4280), c9a1f9e1b(chore: refactor worker pool #4281), c9a2f9e2b(chore: refactor worker pool #4282), c9a3f9e3b(chore: refactor worker pool #4283), c9a4f9e4b(chore: refactor worker pool #4284), c9a5f9e5b(chore: refactor worker pool #4285), c9a6f9e6b(chore: refactor worker pool #4286), c9a7f9e7b(chore: refactor worker pool #4287), c9a8f9e8b(chore: refactor worker pool #4288), c9a9f9e9b(chore: refactor worker pool #4289), c9a10f9e10b(chore: refactor worker pool #4290), c9a11f9e11b(chore: refactor worker pool #4291). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.10.0",
+        "released_at": "2025-11-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.10.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c10a0f9e0b(chore: refactor worker pool #4300), c10a1f9e1b(chore: refactor worker pool #4301), c10a2f9e2b(chore: refactor worker pool #4302), c10a3f9e3b(chore: refactor worker pool #4303), c10a4f9e4b(chore: refactor worker pool #4304), c10a5f9e5b(chore: refactor worker pool #4305), c10a6f9e6b(chore: refactor worker pool #4306), c10a7f9e7b(chore: refactor worker pool #4307), c10a8f9e8b(chore: refactor worker pool #4308), c10a9f9e9b(chore: refactor worker pool #4309), c10a10f9e10b(chore: refactor worker pool #4310), c10a11f9e11b(chore: refactor worker pool #4311). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.11.0",
+        "released_at": "2025-12-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.11.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c11a0f9e0b(chore: refactor worker pool #4320), c11a1f9e1b(chore: refactor worker pool #4321), c11a2f9e2b(chore: refactor worker pool #4322), c11a3f9e3b(chore: refactor worker pool #4323), c11a4f9e4b(chore: refactor worker pool #4324), c11a5f9e5b(chore: refactor worker pool #4325), c11a6f9e6b(chore: refactor worker pool #4326), c11a7f9e7b(chore: refactor worker pool #4327), c11a8f9e8b(chore: refactor worker pool #4328), c11a9f9e9b(chore: refactor worker pool #4329), c11a10f9e10b(chore: refactor worker pool #4330), c11a11f9e11b(chore: refactor worker pool #4331). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.12.0",
+        "released_at": "2025-01-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.12.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c12a0f9e0b(chore: refactor worker pool #4340), c12a1f9e1b(chore: refactor worker pool #4341), c12a2f9e2b(chore: refactor worker pool #4342), c12a3f9e3b(chore: refactor worker pool #4343), c12a4f9e4b(chore: refactor worker pool #4344), c12a5f9e5b(chore: refactor worker pool #4345), c12a6f9e6b(chore: refactor worker pool #4346), c12a7f9e7b(chore: refactor worker pool #4347), c12a8f9e8b(chore: refactor worker pool #4348), c12a9f9e9b(chore: refactor worker pool #4349), c12a10f9e10b(chore: refactor worker pool #4350), c12a11f9e11b(chore: refactor worker pool #4351). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.13.0",
+        "released_at": "2025-02-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.13.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c13a0f9e0b(chore: refactor worker pool #4360), c13a1f9e1b(chore: refactor worker pool #4361), c13a2f9e2b(chore: refactor worker pool #4362), c13a3f9e3b(chore: refactor worker pool #4363), c13a4f9e4b(chore: refactor worker pool #4364), c13a5f9e5b(chore: refactor worker pool #4365), c13a6f9e6b(chore: refactor worker pool #4366), c13a7f9e7b(chore: refactor worker pool #4367), c13a8f9e8b(chore: refactor worker pool #4368), c13a9f9e9b(chore: refactor worker pool #4369), c13a10f9e10b(chore: refactor worker pool #4370), c13a11f9e11b(chore: refactor worker pool #4371). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.14.0",
+        "released_at": "2025-03-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.14.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c14a0f9e0b(chore: refactor worker pool #4380), c14a1f9e1b(chore: refactor worker pool #4381), c14a2f9e2b(chore: refactor worker pool #4382), c14a3f9e3b(chore: refactor worker pool #4383), c14a4f9e4b(chore: refactor worker pool #4384), c14a5f9e5b(chore: refactor worker pool #4385), c14a6f9e6b(chore: refactor worker pool #4386), c14a7f9e7b(chore: refactor worker pool #4387), c14a8f9e8b(chore: refactor worker pool #4388), c14a9f9e9b(chore: refactor worker pool #4389), c14a10f9e10b(chore: refactor worker pool #4390), c14a11f9e11b(chore: refactor worker pool #4391). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.15.0",
+        "released_at": "2025-04-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.15.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c15a0f9e0b(chore: refactor worker pool #4400), c15a1f9e1b(chore: refactor worker pool #4401), c15a2f9e2b(chore: refactor worker pool #4402), c15a3f9e3b(chore: refactor worker pool #4403), c15a4f9e4b(chore: refactor worker pool #4404), c15a5f9e5b(chore: refactor worker pool #4405), c15a6f9e6b(chore: refactor worker pool #4406), c15a7f9e7b(chore: refactor worker pool #4407), c15a8f9e8b(chore: refactor worker pool #4408), c15a9f9e9b(chore: refactor worker pool #4409), c15a10f9e10b(chore: refactor worker pool #4410), c15a11f9e11b(chore: refactor worker pool #4411). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.16.0",
+        "released_at": "2025-05-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.16.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c16a0f9e0b(chore: refactor worker pool #4420), c16a1f9e1b(chore: refactor worker pool #4421), c16a2f9e2b(chore: refactor worker pool #4422), c16a3f9e3b(chore: refactor worker pool #4423), c16a4f9e4b(chore: refactor worker pool #4424), c16a5f9e5b(chore: refactor worker pool #4425), c16a6f9e6b(chore: refactor worker pool #4426), c16a7f9e7b(chore: refactor worker pool #4427), c16a8f9e8b(chore: refactor worker pool #4428), c16a9f9e9b(chore: refactor worker pool #4429), c16a10f9e10b(chore: refactor worker pool #4430), c16a11f9e11b(chore: refactor worker pool #4431). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.17.0",
+        "released_at": "2025-06-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.17.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c17a0f9e0b(chore: refactor worker pool #4440), c17a1f9e1b(chore: refactor worker pool #4441), c17a2f9e2b(chore: refactor worker pool #4442), c17a3f9e3b(chore: refactor worker pool #4443), c17a4f9e4b(chore: refactor worker pool #4444), c17a5f9e5b(chore: refactor worker pool #4445), c17a6f9e6b(chore: refactor worker pool #4446), c17a7f9e7b(chore: refactor worker pool #4447), c17a8f9e8b(chore: refactor worker pool #4448), c17a9f9e9b(chore: refactor worker pool #4449), c17a10f9e10b(chore: refactor worker pool #4450), c17a11f9e11b(chore: refactor worker pool #4451). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.18.0",
+        "released_at": "2025-07-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.18.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c18a0f9e0b(chore: refactor worker pool #4460), c18a1f9e1b(chore: refactor worker pool #4461), c18a2f9e2b(chore: refactor worker pool #4462), c18a3f9e3b(chore: refactor worker pool #4463), c18a4f9e4b(chore: refactor worker pool #4464), c18a5f9e5b(chore: refactor worker pool #4465), c18a6f9e6b(chore: refactor worker pool #4466), c18a7f9e7b(chore: refactor worker pool #4467), c18a8f9e8b(chore: refactor worker pool #4468), c18a9f9e9b(chore: refactor worker pool #4469), c18a10f9e10b(chore: refactor worker pool #4470), c18a11f9e11b(chore: refactor worker pool #4471). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      },
+      {
+        "version": "8.19.0",
+        "released_at": "2025-08-15",
+        "breaking_changes": [],
+        "security_fixes": [],
+        "raw_notes": "Release 8.19.0 maintenance bundle: updated internal transport retry jitter, refactored OpenTelemetry span exporter batching queue for Node 20/22, adjusted source-map resolver caching, bumped internal dev dependencies (@types/node, typescript, eslint, vitest, rollup), and merged 18 community PRs. Commits: c19a0f9e0b(chore: refactor worker pool #4480), c19a1f9e1b(chore: refactor worker pool #4481), c19a2f9e2b(chore: refactor worker pool #4482), c19a3f9e3b(chore: refactor worker pool #4483), c19a4f9e4b(chore: refactor worker pool #4484), c19a5f9e5b(chore: refactor worker pool #4485), c19a6f9e6b(chore: refactor worker pool #4486), c19a7f9e7b(chore: refactor worker pool #4487), c19a8f9e8b(chore: refactor worker pool #4488), c19a9f9e9b(chore: refactor worker pool #4489), c19a10f9e10b(chore: refactor worker pool #4490), c19a11f9e11b(chore: refactor worker pool #4491). CI artifacts: linux-x64-sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855."
+      }
+    ]
+  },
+  "axios": {
+    "package": "axios",
+    "releases": [
+      {
+        "version": "1.7.9",
+        "released_at": "2026-11-18",
+        "breaking_changes": [],
+        "security_fixes": [
+          "Hardened URL parser against protocol-relative redirects."
+        ],
+        "raw_notes": "Patch release with redirect validation improvements."
+      },
+      {
+        "version": "1.7.4",
+        "released_at": "2026-08-22",
+        "breaking_changes": [
+          "Rejects protocol-relative URLs when `baseURL` is set unless `allowAbsoluteUrls: true` is configured."
+        ],
+        "security_fixes": [
+          "CVE-2026-18904: Fixed SSRF bypass on redirect chains."
+        ],
+        "raw_notes": "Security fix for SSRF bypass."
+      }
+    ]
+  }
+}

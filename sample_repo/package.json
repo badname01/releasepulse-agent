@@ -1,0 +1,14 @@
+{
+  "name": "acme-payments-api",
+  "version": "2.14.0",
+  "private": true,
+  "description": "Production payments webhook & ledger service",
+  "dependencies": {
+    "@sentry/node": "8.20.0",
+    "@acme/auth-sdk": "3.1.4",
+    "express": "4.19.2",
+    "axios": "1.6.2",
+    "lodash": "4.17.21",
+    "pg": "8.12.0"
+  }
+}
